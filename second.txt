@@ -1,2 +1,3 @@
 FIIT-26
 stroka1
+stroka2
