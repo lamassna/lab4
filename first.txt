@@ -2,4 +2,8 @@ Dmitried Daiar Petrovich
 stroka
 stroka
 conflict
+<<<<<<< HEAD
 stroka dlya zad3
+=======
+stroka2
+>>>>>>> 137a92a (first.txt in zad3)
